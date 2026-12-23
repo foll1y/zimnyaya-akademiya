@@ -1,0 +1,86 @@
+{
+  "schema": [
+    {
+      "name": "startingLives",
+      "type": "number",
+      "label": "Starting Hearts",
+      "default": 3,
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "name": "bossShieldHp",
+      "type": "number",
+      "label": "Frostimp Shield HP",
+      "default": 6,
+      "min": 4,
+      "max": 10,
+      "step": 2
+    },
+    {
+      "name": "gateApproachSpeed",
+      "type": "number",
+      "label": "Rail Gate Speed",
+      "default": 0.145,
+      "min": 0.08,
+      "max": 0.25,
+      "step": 0.005
+    },
+    {
+      "name": "envelopeSpeed",
+      "type": "number",
+      "label": "Flying Envelope Speed",
+      "default": 82,
+      "min": 40,
+      "max": 150,
+      "step": 2
+    },
+    {
+      "name": "speakingTimerSeconds",
+      "type": "number",
+      "label": "Speaking Timer (sec)",
+      "default": 60,
+      "min": 30,
+      "max": 120,
+      "step": 10
+    },
+    {
+      "name": "pointsPerWord",
+      "type": "number",
+      "label": "Points Per Correct Answer",
+      "default": 50,
+      "min": 10,
+      "max": 150,
+      "step": 10
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.25,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "name": "defaultSfxVolume",
+      "type": "number",
+      "label": "Default SFX Volume",
+      "default": 0.65,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "values": {
+    "startingLives": 3,
+    "bossShieldHp": 6,
+    "gateApproachSpeed": 0.145,
+    "envelopeSpeed": 82,
+    "speakingTimerSeconds": 60,
+    "pointsPerWord": 50,
+    "defaultMusicVolume": 0.25,
+    "defaultSfxVolume": 0.65
+  }
+}
